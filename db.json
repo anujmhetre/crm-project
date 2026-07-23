@@ -1,0 +1,321 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Sarah Jenkins",
+      "email": "admin@crm.com",
+      "password": "admin123",
+      "role": "Admin",
+      "title": "Senior CRM Administrator",
+      "phone": "+1 (555) 234-5678",
+      "company": "Nexus Solutions Inc.",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "createdAt": "2025-01-10T08:30:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Alex Rivera",
+      "email": "sales@crm.com",
+      "password": "sales123",
+      "role": "Sales Executive",
+      "title": "Account Executive",
+      "phone": "+1 (555) 876-5432",
+      "company": "Nexus Solutions Inc.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+      "createdAt": "2025-02-01T09:15:00Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "c1",
+      "fullName": "Acme Global Solutions",
+      "email": "contact@acmeglobal.com",
+      "phone": "+1 (555) 123-4567",
+      "company": "Acme Global",
+      "address": "100 Innovation Way, Suite 400",
+      "city": "San Francisco",
+      "status": "Active",
+      "notes": "Key enterprise account interested in scaling cloud infrastructure.",
+      "createdDate": "2025-11-15"
+    },
+    {
+      "id": "c2",
+      "fullName": "Starlight Dynamics",
+      "email": "billing@starlightdyn.org",
+      "phone": "+1 (555) 987-6543",
+      "company": "Starlight Dynamics",
+      "address": "450 Enterprise Blvd",
+      "city": "New York",
+      "status": "Active",
+      "notes": "Upgraded to Premium tier in Q1.",
+      "createdDate": "2025-12-02"
+    },
+    {
+      "id": "c3",
+      "fullName": "Apex Tech Solutions",
+      "email": "info@apextech.io",
+      "phone": "+1 (555) 345-6789",
+      "company": "Apex Tech",
+      "address": "88 Tech Hub Ave",
+      "city": "Austin",
+      "status": "Pending",
+      "notes": "Contract under review by legal team.",
+      "createdDate": "2026-01-10"
+    },
+    {
+      "id": "c4",
+      "fullName": "Vanguard Logistics",
+      "email": "support@vanguardlogistics.com",
+      "phone": "+1 (555) 456-7890",
+      "company": "Vanguard Logistics",
+      "address": "12 Freight Plaza",
+      "city": "Chicago",
+      "status": "Inactive",
+      "notes": "Paused operations during Q4 restructuring.",
+      "createdDate": "2025-10-20"
+    },
+    {
+      "id": "c5",
+      "fullName": "Horizon Health Systems",
+      "email": "admin@horizonhealth.org",
+      "phone": "+1 (555) 567-8901",
+      "company": "Horizon Health",
+      "address": "500 Medical Center Dr",
+      "city": "Boston",
+      "status": "Active",
+      "notes": "HIPAA compliance audit successfully passed.",
+      "createdDate": "2026-02-05"
+    },
+    {
+      "id": "c6",
+      "fullName": "CyberPulse Media",
+      "email": "media@cyberpulse.net",
+      "phone": "+1 (555) 678-9012",
+      "company": "CyberPulse",
+      "address": "77 Digital Ave",
+      "city": "Seattle",
+      "status": "Active",
+      "notes": "Exploring custom AI integration options.",
+      "createdDate": "2026-02-18"
+    }
+  ],
+  "leads": [
+    {
+      "id": "l1",
+      "fullName": "David Miller",
+      "email": "david.miller@techflow.io",
+      "phone": "+1 (555) 222-3344",
+      "company": "TechFlow Systems",
+      "status": "Proposal Sent",
+      "source": "Website Form",
+      "notes": "Sent custom demo proposal on Monday.",
+      "value": 45000,
+      "createdDate": "2026-03-01"
+    },
+    {
+      "id": "l2",
+      "fullName": "Elena Rostova",
+      "email": "e.rostova@quantumsoft.com",
+      "phone": "+1 (555) 333-4455",
+      "company": "QuantumSoft",
+      "status": "Qualified",
+      "source": "LinkedIn Lead",
+      "notes": "Budget approved for $60k ARR.",
+      "value": 60000,
+      "createdDate": "2026-03-05"
+    },
+    {
+      "id": "l3",
+      "fullName": "Michael Chang",
+      "email": "mchang@synergycorp.com",
+      "phone": "+1 (555) 444-5566",
+      "company": "Synergy Corp",
+      "status": "Contacted",
+      "source": "Referral",
+      "notes": "Initial discovery call scheduled for tomorrow.",
+      "value": 25000,
+      "createdDate": "2026-03-10"
+    },
+    {
+      "id": "l4",
+      "fullName": "Samantha Reed",
+      "email": "sreed@innovate.co",
+      "phone": "+1 (555) 555-6677",
+      "company": "Innovate Co",
+      "status": "New",
+      "source": "Webinar",
+      "notes": "Downloaded product whitepaper.",
+      "value": 18000,
+      "createdDate": "2026-03-14"
+    },
+    {
+      "id": "l5",
+      "fullName": "Robert Thorne",
+      "email": "rthorne@titanlabs.com",
+      "phone": "+1 (555) 666-7788",
+      "company": "Titan Labs",
+      "status": "Won",
+      "source": "Direct Outreach",
+      "notes": "Converted to client account.",
+      "value": 85000,
+      "createdDate": "2026-02-12"
+    }
+  ],
+  "deals": [
+    {
+      "id": "d1",
+      "dealName": "Cloud Platform Migration",
+      "customer": "Acme Global Solutions",
+      "value": 120000,
+      "closingDate": "2026-04-15",
+      "salesExec": "Alex Rivera",
+      "status": "Negotiation",
+      "probability": 80
+    },
+    {
+      "id": "d2",
+      "dealName": "Enterprise License Renewal",
+      "customer": "Starlight Dynamics",
+      "value": 75000,
+      "closingDate": "2026-04-30",
+      "salesExec": "Sarah Jenkins",
+      "status": "Open",
+      "probability": 60
+    },
+    {
+      "id": "d3",
+      "dealName": "Custom CRM Integration Module",
+      "customer": "Apex Tech Solutions",
+      "value": 45000,
+      "closingDate": "2026-03-28",
+      "salesExec": "Alex Rivera",
+      "status": "Won",
+      "probability": 100
+    },
+    {
+      "id": "d4",
+      "dealName": "Security Audit & Upgrade",
+      "customer": "Horizon Health Systems",
+      "value": 90000,
+      "closingDate": "2026-05-10",
+      "salesExec": "Alex Rivera",
+      "status": "Open",
+      "probability": 50
+    },
+    {
+      "id": "d5",
+      "dealName": "Data Analytics Suite",
+      "customer": "CyberPulse Media",
+      "value": 35000,
+      "closingDate": "2026-03-15",
+      "salesExec": "Sarah Jenkins",
+      "status": "Lost",
+      "probability": 0
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Send Q2 Proposal Draft to Acme Global",
+      "customer": "Acme Global Solutions",
+      "assignedTo": "Alex Rivera",
+      "dueDate": "2026-03-25",
+      "priority": "High",
+      "completed": false,
+      "description": "Include custom tier discount options."
+    },
+    {
+      "id": "t2",
+      "title": "Follow up on Starlight Contract Renewal",
+      "customer": "Starlight Dynamics",
+      "assignedTo": "Sarah Jenkins",
+      "dueDate": "2026-03-26",
+      "priority": "Medium",
+      "completed": true,
+      "description": "Call billing manager regarding terms."
+    },
+    {
+      "id": "t3",
+      "title": "Prepare Tech Demo for QuantumSoft",
+      "customer": "QuantumSoft",
+      "assignedTo": "Alex Rivera",
+      "dueDate": "2026-03-28",
+      "priority": "High",
+      "completed": false,
+      "description": "Focus on API connectors and webhooks."
+    },
+    {
+      "id": "t4",
+      "title": "Update CRM Contact Database",
+      "customer": "Internal",
+      "assignedTo": "Sarah Jenkins",
+      "dueDate": "2026-03-30",
+      "priority": "Low",
+      "completed": false,
+      "description": "Verify inactive customer emails."
+    }
+  ],
+  "meetings": [
+    {
+      "id": "m1",
+      "title": "Product Demo & Architecture Review",
+      "customer": "Acme Global Solutions",
+      "date": "2026-03-26",
+      "time": "10:00 AM",
+      "location": "Google Meet",
+      "description": "Walkthrough of new features and security specs."
+    },
+    {
+      "id": "m2",
+      "title": "Quarterly Strategy Sync",
+      "customer": "Starlight Dynamics",
+      "date": "2026-03-27",
+      "time": "02:30 PM",
+      "location": "Conference Room A",
+      "description": "Review roadmap and renewal goals."
+    },
+    {
+      "id": "m3",
+      "title": "Discovery Call with Synergy Corp",
+      "customer": "Synergy Corp",
+      "date": "2026-03-29",
+      "time": "11:15 AM",
+      "location": "Zoom",
+      "description": "Identify business pain points and workflow needs."
+    }
+  ],
+  "activities": [
+    {
+      "id": "act1",
+      "user": "Alex Rivera",
+      "action": "converted lead",
+      "target": "Robert Thorne (Titan Labs)",
+      "timestamp": "2 hours ago",
+      "type": "lead"
+    },
+    {
+      "id": "act2",
+      "user": "Sarah Jenkins",
+      "action": "closed deal",
+      "target": "Apex Tech Solutions ($45,000)",
+      "timestamp": "5 hours ago",
+      "type": "deal"
+    },
+    {
+      "id": "act3",
+      "user": "Alex Rivera",
+      "action": "scheduled meeting",
+      "target": "Product Demo with Acme Global",
+      "timestamp": "1 day ago",
+      "type": "meeting"
+    },
+    {
+      "id": "act4",
+      "user": "Sarah Jenkins",
+      "action": "added customer",
+      "target": "Horizon Health Systems",
+      "timestamp": "2 days ago",
+      "type": "customer"
+    }
+  ]
+}
